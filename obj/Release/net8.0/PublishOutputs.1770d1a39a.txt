@@ -1,7 +1,0 @@
-C:\Users\ssdid\source\repos\SoloBrandsCatalog\SoloBrandsCatalog\obj\Release\net8.0\PubTmp\Out\SoloBrandsCatalog.exe
-C:\Users\ssdid\source\repos\SoloBrandsCatalog\SoloBrandsCatalog\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
-C:\Users\ssdid\source\repos\SoloBrandsCatalog\SoloBrandsCatalog\obj\Release\net8.0\PubTmp\Out\appsettings.json
-C:\Users\ssdid\source\repos\SoloBrandsCatalog\SoloBrandsCatalog\obj\Release\net8.0\PubTmp\Out\SoloBrandsCatalog.dll
-C:\Users\ssdid\source\repos\SoloBrandsCatalog\SoloBrandsCatalog\obj\Release\net8.0\PubTmp\Out\SoloBrandsCatalog.deps.json
-C:\Users\ssdid\source\repos\SoloBrandsCatalog\SoloBrandsCatalog\obj\Release\net8.0\PubTmp\Out\SoloBrandsCatalog.runtimeconfig.json
-C:\Users\ssdid\source\repos\SoloBrandsCatalog\SoloBrandsCatalog\obj\Release\net8.0\PubTmp\Out\SoloBrandsCatalog.pdb
